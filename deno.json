@@ -1,17 +1,6 @@
 {
   "tasks": {
-    "dev": "deno run --watch main.ts",
-    "bot": "deno run --allow-net --allow-env -R --allow-write --allow-run --allow-ffi fandom-bot/main.ts",
-    "fbot": "deno run --watch --allow-net --allow-env -R --allow-write --allow-run --allow-ffi --allow-sys fandom-bot/fbot.ts",
-    "main": "deno run --allow-net --allow-env --allow-read --allow-write --allow-run main.ts",
-    "mwall": "deno run --allow-net --allow-env --allow-read --allow-write --allow-run fandom-bot/mwall.ts",
-    "test": "deno run --allow-net --allow-env --allow-read --allow-write --allow-run fandom-bot/test.ts",
-    "ttm": "deno run --allow-net --allow-env --allow-read --allow-write --allow-run modules/templatetomodule.ts",
-    "reports": "deno run --allow-net --allow-env --allow-read --allow-write --allow-run fandom-bot/reports.ts",
-    "devi": "deno run --allow-net --allow-env --allow-read --allow-write --allow-run --allow-sys fandom-bot/devi.ts",
-    "pscan": "deno run --allow-net --allow-env --allow-read --allow-write --allow-run --allow-sys fandom-bot/pscan.ts",
-    "mdaf": "deno run --allow-net --allow-env --allow-read --allow-write --allow-run --allow-sys fandom-bot/mdaf.ts",
-    "flreplace": "deno run --allow-net --allow-env --allow-read --allow-write --allow-run --allow-sys exscripts/filterlistreplace.ts"
+    "devi": "deno run --allow-net --allow-env --allow-read --allow-write --allow-run --allow-sys main.ts"
   },
   "imports": {
     "@bokuweb/image-diff-wasm": "npm:@bokuweb/image-diff-wasm@^0.1.0",

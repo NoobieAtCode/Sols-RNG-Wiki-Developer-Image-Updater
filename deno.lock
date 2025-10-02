@@ -10,8 +10,10 @@
     "npm:@bokuweb/image-diff-wasm@0.1": "0.1.0",
     "npm:@types/node@*": "22.15.15",
     "npm:axios-cookiejar-support@^6.0.4": "6.0.4_axios@1.11.0_tough-cookie@5.1.2",
+    "npm:axios@*": "1.7.7",
     "npm:axios@1.7.7": "1.7.7",
     "npm:axios@^1.11.0": "1.11.0",
+    "npm:bad-words@*": "4.0.0",
     "npm:canvas@^2.11.2": "2.11.2",
     "npm:discord.js@^14.21.0": "14.21.0",
     "npm:dotenv@*": "16.6.1",
@@ -302,6 +304,15 @@
         "form-data",
         "proxy-from-env"
       ]
+    },
+    "bad-words@4.0.0": {
+      "integrity": "sha512-fLjG/I0N3I7xhurqGnGitSRD10UeEE63a7hyXtutQDpxo4+Eal+i7veWeZxZJPNtsl6X1mUIoWPwt8gQ7NMQUw==",
+      "dependencies": [
+        "badwords-list"
+      ]
+    },
+    "badwords-list@2.0.1-4": {
+      "integrity": "sha512-FxfZUp7B9yCnesNtFQS9v6PvZdxTYa14Q60JR6vhjdQdWI4naTjJIyx22JzoER8ooeT8SAAKoHLjKfCV7XgYUQ=="
     },
     "balanced-match@1.0.2": {
       "integrity": "sha512-3oSeUO0TMV67hN1AmbXsK4yaqU7tjiHlbxRDZOpH0KW9+CeX4bRAaX0Anxt0tx2MrpRpWwQaPwIlISEJhYU5Pw=="
